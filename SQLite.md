@@ -7,22 +7,22 @@ SQLite is famous for its great feature zero-configuration, which means no comple
 
 ### Step 3 − Create a folder C:\>sqlite and unzip above two zipped files in this folder, which will give you sqlite3.def, sqlite3.dll and sqlite3.exe files.
 
-Step 4 − Add C:\>sqlite in your PATH environment variable and finally go to the command prompt and issue sqlite3 command, which should display the following result.
+### Step 4 − Add C:\>sqlite in your PATH environment variable and finally go to the command prompt and issue sqlite3 command, which should display the following result.
 
-C:\>sqlite3
-SQLite version 3.7.15.2 2013-01-09 11:53:05
-Enter ".help" for instructions
-Enter SQL statements terminated with a ";"
-sqlite>
+* C:\>sqlite3
+* SQLite version 3.7.15.2 2013-01-09 11:53:05
+* Enter ".help" for instructions
+* Enter SQL statements terminated with a ";"
+* sqlite>
 
 ## Install SQLite on Linux
 Today, almost all the flavors of Linux OS are being shipped with SQLite. So you just issue the following command to check if you already have SQLite installed on your machine.
 
-$sqlite3
-SQLite version 3.7.15.2 2013-01-09 11:53:05
-Enter ".help" for instructions
-Enter SQL statements terminated with a ";"
-sqlite>
+* $sqlite3
+* SQLite version 3.7.15.2 2013-01-09 11:53:05
+* Enter ".help" for instructions
+* Enter SQL statements terminated with a ";"
+* sqlite>
 
 If you do not see the above result, then it means you do not have SQLite installed on your Linux machine. Following are the following steps to install SQLite −
 
@@ -53,9 +53,9 @@ Though the latest version of Mac OS X comes pre-installed with SQLite but if you
 
 The above procedure will end with SQLite installation on your Mac OS X machine. Which you can verify by issuing the following command −
 
-$sqlite3
-SQLite version 3.7.15.2 2013-01-09 11:53:05
-Enter ".help" for instructions
-Enter SQL statements terminated with a ";"
-sqlite>
+* $sqlite3
+* SQLite version 3.7.15.2 2013-01-09 11:53:05
+* Enter ".help" for instructions
+* Enter SQL statements terminated with a ";"
+* sqlite>
 Finally, you have SQLite command prompt where you can issue SQLite commands for your exercises.
