@@ -24,6 +24,8 @@ Enter SQL statements terminated with a ";"
 sqlite>
 If you do not see the above result, then it means you do not have SQLite installed on your Linux machine. Following are the following steps to install SQLite −
 
+## Install SQLite on Mac or Linux
+
 Step 1 − Go to SQLite download page and download sqlite-autoconf-*.tar.gz from source code section.
 
 Step 2 − Run the following command −
